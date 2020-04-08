@@ -113,3 +113,6 @@ HTTP 메서드는 단일 인터페이스(uniform interface) 제약 조건을 구
 |POST|/library/books|새로 도서 주문을 한다.|
 |DELETE|/library/books/isbn/12345678|ISBN 이 12345678 인 도서 정보를 삭제한다.|
 
+## References.
+
+> https://spring.io/guides/tutorials/bookmarks/
