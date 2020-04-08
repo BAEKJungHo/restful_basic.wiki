@@ -31,4 +31,4 @@ REST 는 무상태성(statelessness) 을 기본으로 합니다. 클라이언트
 리차드슨 성숙 모델은, REST 를 리소스, 메서드, 하이퍼미디어 등의 용어를 사용해 알기 쉽게 설명한 모델로서 HTTP 를 전송 계층의 관점에서 
 바라보는 것으로 시작한다.
 
-![RESTFUL](C:\Users\qorwj\OneDrive\바탕 화면\Privacy\사진\블로그\RESTF.jpg)
+![RESTFUL](https://github.com/BAEKJungHo/RESTFul/blob/master/images/RESTF.JPG)
