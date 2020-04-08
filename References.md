@@ -1,0 +1,2 @@
+- https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
+- RESTful 자바 패턴과 실전 응용
