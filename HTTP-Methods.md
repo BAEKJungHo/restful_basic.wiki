@@ -1,5 +1,7 @@
 # HTTP Methods
 
+![httpmethod](https://user-images.githubusercontent.com/47518272/155489152-ed9b5d32-9708-4833-b488-87e562d4e35d.png)
+
 - GET 
   - 클라이언트가 서버의 리소스를 요청할 때 사용
   - 캐시 사용 하는 경우 최종 결과가 캐시에 저장됨(캐싱 사용 가능)
